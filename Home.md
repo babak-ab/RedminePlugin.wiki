@@ -1,2 +1,2 @@
-Welcome to the QRedminePlugin wiki!
-[نحوه تغییر مسیر]
+How Create Qt Creator Plug-in
+
